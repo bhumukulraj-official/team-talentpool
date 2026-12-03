@@ -1,0 +1,129 @@
+{
+  "repoName": "team-talentpool",
+  "lane": "team",
+  "productName": "TalentPool",
+  "displayTitle": "TalentPool - Niche Job Board",
+  "sourceFolder": "nestlancer-documentation/projects/44-talentpool",
+  "stage": "planning",
+  "seedStatus": "not_seeded",
+  "notes": [
+    "Copied from the planning pack. No quote has been issued, no payment has been received, and no delivery has been accepted.",
+    "Request budget on the studio API is paise. Quote line items are rupees. Payment amounts are paise.",
+    "Assign a real Nestlancer client account before writing seed JSON. Do not mark this project completed in seed until handover evidence exists."
+  ],
+  "request": {
+    "title": "TalentPool - Niche Job Board",
+    "description": "Generic Naukri too crowded. The original business claims are supplied assumptions, not independently validated market statistics.",
+    "buildConcept": "Job board for specific niche (e.g. \"Remote Python Jobs India\").",
+    "intendedBuyer": "HR Startup / Community",
+    "clientAccount": null,
+    "category": "webDevelopment",
+    "currency": "INR",
+    "budget": {
+      "proposedRupees": 12000,
+      "proposedPaise": 1200000,
+      "minPaise": 1200000,
+      "maxPaise": 1200000,
+      "flexible": false
+    },
+    "requirements": [
+      "F1: Publish niche job listings through moderated admin form.",
+      "F2: Filter by location and skills.",
+      "F3: Collect consented applications or external apply clicks.",
+      "F4: Expire listings and export applications."
+    ],
+    "timeline": null
+  },
+  "quote": {
+    "status": "not_issued",
+    "currency": "INR",
+    "taxPercentage": null,
+    "taxNote": "Tax treatment is unconfirmed. Hosting, domains, messaging, API fees and payment transaction fees are excluded and paid by the client.",
+    "totalRupees": 12000,
+    "totalPaise": 1200000,
+    "pilotLabel": "single-business MVP",
+    "lineItems": [
+      {
+        "description": "Brief, prototype and provider feasibility",
+        "quantity": 1,
+        "unitPriceRupees": 2400,
+        "unitPricePaise": 240000
+      },
+      {
+        "description": "Implement the approved pilot workflow",
+        "quantity": 1,
+        "unitPriceRupees": 6600,
+        "unitPricePaise": 660000
+      },
+      {
+        "description": "Acceptance tests and defect corrections",
+        "quantity": 1,
+        "unitPriceRupees": 1800,
+        "unitPricePaise": 180000
+      },
+      {
+        "description": "Deployment instructions and handover",
+        "quantity": 1,
+        "unitPriceRupees": 1200,
+        "unitPricePaise": 120000
+      }
+    ],
+    "schedule": {
+      "label": "50/50",
+      "advance": {
+        "when": "accepted quote/agreement",
+        "rupees": 6000,
+        "paise": 600000
+      },
+      "final": {
+        "when": "agreed final review gate",
+        "rupees": 6000,
+        "paise": 600000
+      }
+    },
+    "revisionsIncluded": null,
+    "requiresContract": null,
+    "validUntil": null,
+    "excludedScope": "ATS automation, paid employer subscriptions, resume ranking, scraped job aggregation. Also excluded: native mobile apps, enterprise multi-tenancy unless explicitly scoped, data migration, 24/7 support, custom hardware, penetration-test certification and full legal/tax compliance certification."
+  },
+  "delivery": {
+    "status": "not_started",
+    "truthfulDescription": "proposed TalentPool pilot for HR Startup / Community",
+    "gates": [
+      {
+        "id": "M1",
+        "name": "M1 — scope feasibility",
+        "evidence": "F1 inputs, sample data, access/permissions and provider sandbox success",
+        "clientApproval": "Owner approves bounded scope and baseline fixtures",
+        "status": "pending"
+      },
+      {
+        "id": "M2",
+        "name": "M2 — reviewable pilot",
+        "evidence": "Demonstrate F1–F4 and failure handling on staging",
+        "clientApproval": "Owner reviews artifacts and requests in-scope corrections",
+        "status": "pending"
+      },
+      {
+        "id": "M3",
+        "name": "M3 — handover",
+        "evidence": "Acceptance tests, repository/export, deployment instructions and restore evidence",
+        "clientApproval": "Named signatory records final acceptance",
+        "status": "pending"
+      }
+    ],
+    "goNoGo": [
+      "No unauthorized scraping or fake job claims.",
+      "Protect applicant resumes.",
+      "Employer verification remains manual."
+    ],
+    "repositoryUrl": null,
+    "deploymentUrl": null,
+    "acceptance": {
+      "signatory": null,
+      "date": null
+    },
+    "paymentsReceived": [],
+    "finalDelivery": null
+  }
+}
