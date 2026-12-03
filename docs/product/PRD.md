@@ -1,6 +1,6 @@
 # Product requirements — TalentPool
 
-Status: approved for build. Budget envelope: ₹12,000.
+Status: approved for build. Budget envelope: ₹28,000.
 
 ## Business problem
 Generic Naukri too crowded. The original business claims are supplied assumptions, not independently validated market statistics.

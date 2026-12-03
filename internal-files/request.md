@@ -23,8 +23,8 @@ Job board for specific niche (e.g. "Remote Python Jobs India").
 - **F4:** Expire listings and export applications.
 
 ## Budget the request would carry
-- Proposed: ₹12,000
-- Same amount in paise for `POST /requests`: 1200000
+- Proposed: ₹28,000
+- Same amount in paise for `POST /requests`: 2800000
 - Currency: INR
 - Flexible: no, until a client negotiates
 - Deadline: not set
