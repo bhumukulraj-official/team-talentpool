@@ -28,8 +28,13 @@ Quote line items on the studio API use rupees.
 ATS automation, paid employer subscriptions, resume ranking, scraped job aggregation. Also excluded: native mobile apps, enterprise multi-tenancy unless explicitly scoped, data migration, 24/7 support, custom hardware, penetration-test certification and full legal/tax compliance certification.
 
 ## Still open before a quote is sent
-- Tax inclusive or exclusive
-- Revisions included
-- Whether a contract signature is required
-- Quote valid-until date
-- Warranty, support, cancellation and IP terms
+
+| Item | Owner | Status | Due gate / build impact |
+|---|---|---|---|
+| TP-01 employer verification/moderation roles/rejection/republish | Client board operator | Open — blocker | M1; blocks jobs |
+| TP-02 job fields/apply mode/expiry/time zone/expired visibility | Client board operator | Open — blocker | M1; blocks jobs/applications |
+| TP-03 location/skill normalization/filter semantics/empty/ties | Client board operator | Open — blocker | M1; blocks filters |
+| TP-04 resume access/type/size/retention/employer/applicant permissions | Client board operator + privacy owner | Open — blocker | M1; blocks resumes/applications |
+| TP-05 external apply allowlist/click measurement/consent/notice | Client board operator + Studio lead | Open — blocker | M1; blocks external apply |
+| TP-06 application export fields/formula escaping/fixtures/acceptance signatory | Client owner | Open — blocker | M2/M3; blocks export/acceptance |
+| TP-07 tax inclusive/exclusive, revisions, contract signature, quote validity, warranty, support, cancellation and IP | Studio lead + Client owner | Open — commercial gate | Blocks quote/contract |
